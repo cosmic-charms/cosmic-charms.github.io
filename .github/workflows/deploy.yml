@@ -41,7 +41,6 @@ jobs:
     uses: ./.github/workflows/build.yml
     secrets: inherit
     with:
-      upload_preview_artifact: false
       upload_pages_artifact: true
 
   deploy:

@@ -4,10 +4,6 @@ on:
   pull_request:
   workflow_call:
     inputs:
-      upload_preview_artifact:
-        description: Upload dist/ as a downloadable preview artifact
-        type: boolean
-        default: false
       upload_pages_artifact:
         description: Upload dist/ as a GitHub Pages artifact
         type: boolean
@@ -56,14 +52,6 @@ jobs:
           test -d dist/assets/images
           test -d dist/_astro
           echo "Astro static build succeeded."
-
-      - name: Upload preview artifact
-        if: inputs.upload_preview_artifact
-        uses: actions/upload-artifact@v5
-        with:
-          name: astro-site-preview
-          path: dist
-          if-no-files-found: error
 
       - name: Upload Pages artifact
         if: inputs.upload_pages_artifact
