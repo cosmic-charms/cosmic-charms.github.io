@@ -34,8 +34,10 @@
 		"@cosmic-charms/infrastructure": "^1.5.1",
 		"daisyui": "^5.8.2",
 		"eslint": "^9.39.4",
+		"eslint-plugin-astro": "^1.7.0",
 		"husky": "^9.1.7",
 		"prettier": "^3.8.1",
+		"prettier-plugin-astro": "^1.1.2",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3"
 	}
